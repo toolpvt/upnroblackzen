@@ -1,0 +1,26 @@
+{
+  "Version": "1.0",
+  "Notification": "Fix Item Map lỗi không tự biến mất",
+  "Update": [
+    {
+      "Name": "TOOLPVT.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroblackzen/main/TOOLPVT.exe",
+      "Path": "\\"
+    },
+    {
+      "Name": "TOOL_UPSM.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroblackzen/main/TOOL_UPSM.exe",
+      "Path": "\\"
+    },
+    {
+      "Name": "iditem.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroblackzen/main/iditem.txt",
+      "Path": "\\"
+    },
+    {
+      "Name": "mapid.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroblackzen/main/mapid.txt",
+      "Path": "\\"
+    }
+  ]
+}
